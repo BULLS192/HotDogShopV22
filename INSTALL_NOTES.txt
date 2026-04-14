@@ -1,0 +1,10 @@
+V21 Real Step 7 ID Fix
+
+Upload all files in this folder to your GitHub repository root, replacing existing files.
+Then hard refresh your live site with Ctrl + Shift + R.
+
+This rebuild fixes the actual Step 7 select IDs used by your current index.html:
+- series-place-1-a / series-place-1-b
+- series-place-2-a / series-place-2-b
+- series-place-3-a / series-place-3-b
+- series-place-4-a / series-place-4-b
